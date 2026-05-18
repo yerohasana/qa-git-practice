@@ -1,0 +1,2 @@
+"# My QA Notes" 
+"Git is a version control system" 
