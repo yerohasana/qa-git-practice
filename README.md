@@ -1,2 +1,10 @@
-# qa-git-practice
-git practice QA OPs KP2
+# \## QA Testing Notes
+
+# 
+
+# \- Test environment: Staging
+
+# \- Testing type: Manual testing
+
+# \- Status: In Progress
+
